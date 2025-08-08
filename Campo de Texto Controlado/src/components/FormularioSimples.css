@@ -1,0 +1,191 @@
+/* Container principal  */
+#formulario-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+}
+
+/* Card principal */
+.formulario-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  padding: 3rem;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.formulario-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Título */
+.titulo-formulario {
+  color: #2d3436;
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+  font-size: 2.2rem;
+}
+
+/* Grupo do input */
+.input-group {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #636e72;
+  font-size: 1.1rem;
+}
+
+/* Campo de texto - Seletor mais específico para sobrescrever Bootstrap */
+.formulario-card .campo-texto {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1.1rem;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: #f8f9fa;
+  color: #2d3436;
+  transition: all 0.3s ease;
+  outline: none;
+  box-sizing: border-box;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.campo-texto:focus {
+  border-color: #6c5ce7;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+  transform: translateY(-2px);
+}
+
+.campo-texto:hover {
+  border-color: #a29bfe;
+}
+
+/* Área de resultado */
+.resultado-area {
+  background: linear-gradient(135deg, #fd79a8, #fdcb6e);
+  padding: 1.5rem;
+  border-radius: 15px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 20px rgba(253, 121, 168, 0.2);
+}
+
+.resultado-texto {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.label-resultado {
+  font-weight: 300;
+}
+
+.texto-resultado {
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  display: inline-block;
+  min-width: 100px;
+}
+
+/* Informações do estado */
+.info-estado {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.info-item {
+  color: white;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+/* Botão limpar */
+.btn-limpar {
+  background: linear-gradient(135deg, #e17055, #d63031);
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(214, 48, 49, 0.3);
+}
+
+.btn-limpar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(214, 48, 49, 0.4);
+}
+
+.btn-limpar:active {
+  transform: translateY(0);
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+  .formulario-card {
+    padding: 2rem;
+    margin: 10px;
+  }
+
+  .titulo-formulario {
+    font-size: 1.8rem;
+  }
+
+  .campo-texto {
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .resultado-texto {
+    font-size: 1rem;
+  }
+
+  .info-estado {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+  }
+}
+
+/* Animação quando o texto é digitado */
+.texto-resultado {
+  animation: pulsar 0.3s ease-in-out;
+}
+
+@keyframes pulsar {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
